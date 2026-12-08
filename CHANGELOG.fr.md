@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=d9ed4cac965bae6854d8b85d1fec00e1bc395b0b2eaff33142b63a9bae0b257f -->
+<!-- phil-dev source-sha256=a221f681ce0d5b9b54c3586763733f462729d8cd0d7fb19df01e44aebbba1d30 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,22 @@
 Tous les changements notables de `tilttek/inventory` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## Non publié
+
+La prochaine version est la 0.2.0-alpha.
+
+### Ajouté
+
+- `CharacterSheet\SheetGear`, une intégration facultative avec `tilttek/character-sheet`, désormais suggéré et requis
+  en développement : ce qu'un porteur a équipé dans un inventaire, avec les bonus que l'application donne à chaque clé
+  d'objet, comme objets équipés de sa fiche sous `inventory.` suivi de la clé, qui donnent aux statistiques que ses
+  formules lisent sous `gear.<stat>` ; mis sur une fiche après ses propres objets, à la place de ceux qu'un appel
+  précédent y a mis.
+- `CharacterSheet\SheetCapacity`, un `Contract\CarrierCapacity` de la même intégration : la capacité de chaque porteur
+  lue dans une valeur de sa fiche, la valeur dérivée `carry` par défaut, par la fiche que l'application donne à chaque
+  porteur ; la capacité par défaut des règles pour un porteur sans fiche, dont la fiche est introuvable ou sans règles,
+  ou ne calcule pas cette valeur.
 
 ## 0.1.0-alpha - 2026-11-27
 

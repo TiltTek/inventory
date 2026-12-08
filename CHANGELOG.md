@@ -6,6 +6,18 @@ All notable changes to `tilttek/inventory` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.0-alpha - 2026-12-08
+
+### Added
+
+- `CharacterSheet\SheetGear`, an optional integration with `tilttek/character-sheet`, now suggested and required in
+  development: what a carrier has equipped in an inventory, with the bonuses the application gives each item key, as
+  equipped items of its sheet under `inventory.` then the key, which give to the stats its formulas read as
+  `gear.<stat>`; put on a sheet after its own items, in place of those an earlier call put there.
+- `CharacterSheet\SheetCapacity`, a `Contract\CarrierCapacity` of the same integration: each carrier's capacity read
+  from a value of its sheet, the derived value `carry` by default, through the sheet the application gives each carrier;
+  the rules' default for a carrier without a sheet, whose sheet is not found or has no rules, or computes no such value.
+
 ## 0.1.0-alpha - 2026-11-27
 
 ### Added
