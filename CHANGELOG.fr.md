@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=a221f681ce0d5b9b54c3586763733f462729d8cd0d7fb19df01e44aebbba1d30 -->
+<!-- phil-dev source-sha256=83c70b879cf94e4beccad2bb321f8cce0e95f224135973732e5d1e6c286463ef -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,24 @@ Tous les changements notables de `tilttek/inventory` seront consignés dans ce f
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.3.0-alpha - 2026-12-18
 
-La prochaine version est la 0.2.0-alpha.
+### Ajouté
+
+- Les objets cachés : `Item::$hidden` et `Item::withHidden()`, `Inventories::add(..., hidden: true)`, `hide()` et
+  `reveal()`, journalisés et annoncés comme `Change::Hidden` et `Change::Revealed`. Un objet caché le reste quand il se
+  déplace, se divise, est équipé ou est transféré.
+- Les vues publiques, pour qui ne peut pas voir ce qui est caché : `publicItems()`, `publicItemsAt()`, `publicLoad()`,
+  `publicLoads()` et `publicFill()`, qui omettent les objets cachés et tout ce que contient un contenant caché.
+
+### Sécurité
+
+- Un total public ne trahit jamais un objet caché : la charge publique compte son total, son palier et sa marge sans
+  les objets cachés, un porteur qui ne porte que des objets cachés n'a pas de charge publique, et le remplissage public
+  d'un contenant caché est refusé comme s'il n'existait pas. Les vues complètes, `load()`, `loads()` et `fill()`, les
+  comptent toujours, comme le font les règles de port.
+
+## 0.2.0-alpha - 2026-12-08
 
 ### Ajouté
 
