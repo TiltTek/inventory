@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=83c70b879cf94e4beccad2bb321f8cce0e95f224135973732e5d1e6c286463ef -->
+<!-- phil-dev source-sha256=93f4d14b7dfe770b68c493c6de4430c3ebaaad5f0015c1d5be2a701f322d52be -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `tilttek/inventory` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.1-alpha - 2026-12-26
+
+### Sécurité
+
+- Exige `tilttek/rpg-systems` 0.2.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.3.0-alpha - 2026-12-18
 
